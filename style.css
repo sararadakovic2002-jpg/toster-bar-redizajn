@@ -1,0 +1,301 @@
+nav {
+    background-color: darkblue;
+    padding: 20px;
+    display:flex;
+    justify-content: center;
+    gap: 30px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: darkblue;
+    padding: 10px;
+}
+header h1 {
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-shadow: 2px 2px darkorange;
+padding: 10px
+}
+nav a:hover {
+    cursor: pointer;
+    color: darkorange;
+    font-weight: bold;
+}
+main {
+    background-color: darkorange;
+}
+body {
+    margin: 0;
+    padding:0;
+    background-color: darkorange;
+}
+main h2 {
+    color: white;
+    text-align: center;
+}
+main p {
+    color: white;
+    text-align: center;
+}
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.dugme {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 18px 45px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+
+}
+.dugme:hover {
+    color: darkorange;
+    font-weight: bold;
+    cursor: pointer;
+}
+.slika {
+    position: relative;
+    width: 100%;
+}
+.slika img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+}
+.opis {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translate(-50%);
+    text-align: center;
+    width: 90%;
+    font-size: 30px;
+    font-weight: bold;
+}
+.dugme {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 18px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.opis p {
+    color: darkblue;
+    background-color: darkorange;
+    opacity: 80%;
+    border-radius: 10%;
+    padding: 10px;
+}
+header img {
+    width: 50px;
+    height: 50px;
+    
+}
+.burgeri {
+    display:flex;
+    justify-content:center;
+    gap: 70px;
+}
+footer img {
+    width: 50px;
+    height: 50px;
+}
+.slikadole {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+
+.info {
+    display: flex;
+    gap: 100px;
+    align-items: flex-start;
+    margin-left: 50px;
+}
+.burgerimeni img {
+    width: 500px;
+    height: 500px;
+    border: 10px solid darkblue;
+    margin-top: 10px;
+}
+
+.textburger {
+    display: flex;
+    flex-direction: column;
+}
+.burgerimeni {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    text-align: justify;
+}
+.burgeritext h3 {
+    text-align: center;
+    color: darkblue;
+    text-decoration-line: underline;
+    font-weight: bold;
+    font-size: 20px;
+}
+.burgerlista ul li {
+     text-align: justify;
+    line-height: 0.7;
+    color: white;
+
+    
+}
+.burgerlista {
+    list-style: none;
+}
+.burgerlista li {
+    text-align: justify;
+    color: white;
+    margin-bottom: 8px;
+
+}
+.burgerlista li p {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.burgerlista {
+    background-color: darkblue;
+    padding: 20px;
+    border-radius: 10px;
+    opacity: 80%;
+
+}
+.prilozilista {
+    list-style: none;
+}
+.prilozimeni {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+.prilozimeni img {
+     width: 500px;
+    height: 500px;
+    border: 10px solid darkblue;
+}
+.prilozilista li {
+   text-align: justify;
+    color: white;
+    margin-bottom: 8px; 
+}
+.prilozilista {
+    background-color: darkblue;
+    padding: 20px;
+    border-radius: 10px;
+    opacity: 80%;
+    margin-left: 50px;
+}
+.prilozilista p {
+    text-align: left;
+}
+.burgerlista p {
+    text-align: left;
+}
+    
+
+.prilozitext h3 {
+    text-align: center;
+    color: darkblue;
+    text-decoration-line: underline;
+    font-weight: bold;
+    font-size: 20px;
+}
+.info {
+    display: flex;
+    gap: 100px;
+    padding: 20px;
+    justify-content: center;
+    color: white;
+}
+.forma {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.rezervacija input {
+    display: flex;
+    flex-direction: column;
+}
+.forma h2 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 10px;
+
+}
+.forma h1 {
+    color: white;
+    margin-bottom: 3px;
+}
+.rezervacija button {
+    background-color: darkblue;
+    color: white;
+    width: 100px;
+    height: 50px;
+    margin-top: 5px;
+}
+.rezervacija button:hover {
+    cursor: pointer;
+    color: darkorange;
+}
+.telefon {
+    color: white;
+    font-size: 30px;
+}
+.telefon h4 {
+    text-align: center;
+    background-color: darkblue;
+}
+.restoranslika img {
+     width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.restoranslika {
+    position: relative;
+}
+.dugme2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: darkblue;
+    color: white;
+    padding: 20px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 15px;
+    font-size: 20px;
+}
+.dugme2:hover {
+    cursor: pointer;
+    color: darkorange;
+}
+.burgerimeni img {
+    margin-top: 70px;
+}
+
+
+
+
+
+
+
